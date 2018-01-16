@@ -1,0 +1,1 @@
+Navigating the map is as easy as with any other application - just employ **the mouse** (buttons and wheel) and/or **the arrow keys**.
